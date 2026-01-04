@@ -335,7 +335,7 @@ button:focus:not(:focus-visible) {
 
 @media (min-width: 576px) {
   .main-banner {
-    padding: 270px 0px 400px 0px;
+    padding: 270px 0px 260px 0px;
   }
 }
 
